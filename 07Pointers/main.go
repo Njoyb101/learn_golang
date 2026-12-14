@@ -4,18 +4,34 @@ import (
 	"fmt"
 )
 
+
+/*
+
+|Item    | Address  | Value    |
+|--------|----------|----------|
+|myNumber|0x000b2008|   20     |
+|myPtr   |0x000b3009|0x000b2008|
+
+myPtr = '0x000b2008'
+*myPtr = Value at the address stored in the pointer
+       = Value at '0x000b2008'
+	   = 20
+myNumber = 20
+
+*/
+
 func main() {
 	var welcome string = "Welcome to Time management"
 	fmt.Println(welcome)
 
 	var ptr *int // Pointer to store integer  pointer '*'
-	fmt.Println("Default pointer value =", ptr)
+	fmt.Println("Default pointer value =", ptr) // default value is <nil>
 
 	myNumber := 20
 
 	var myPtr = &myNumber  // here it holds the address of myNumber Variable reference = '&'
-	fmt.Println("New Address Pointer = ", myPtr)        // returns the address
-	fmt.Println("New Address Pointer Value = ", *myPtr) // returns the value the address holds = 20
+	fmt.Println("New Address Pointer = ", myPtr)        // returns the address of myNumber
+	fmt.Println("New Address Pointer Value = ", *myPtr) // returns the value the address holds = 20 ( Value at address )
 
 	fmt.Println("Update Pointer not Variable")
 	fmt.Println("===========================")
