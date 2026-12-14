@@ -9,7 +9,7 @@ func main() {
 	var welcome string = "Welcome to Slices"
 	fmt.Println(welcome)
 
-	var fruits = []string{"mango", "guava"}
+	var fruits = []string{"mango", "guava"} // [XX] string {...} if this XX is there then array else slice
 	fmt.Printf("Types of fruits is %T \n", fruits)
 	fmt.Println(fruits)
 
