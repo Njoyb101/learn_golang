@@ -28,9 +28,17 @@ func main() {
 		fmt.Println("Odd Number")
 	}
 
+	// AND
 	if num := 3; num <= 10 {
 		fmt.Println("Less than equal to 10")
 	}else{
 		fmt.Println("More than 10")
+	}
+
+	// OR
+	if num := 3; num <= 10 || num == 20 {
+		fmt.Println("Less than or equal to 10, or equal to 20")
+	} else {
+		fmt.Println("More than 10 (and not 20)")
 	}
 }
